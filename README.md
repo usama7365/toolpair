@@ -3,7 +3,7 @@
 [![CI](https://github.com/usama7365/toolpair/actions/workflows/ci.yml/badge.svg)](https://github.com/usama7365/toolpair/actions/workflows/ci.yml)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)
 ![No dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
-[![MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+[![MIT](https://img.shields.io/badge/license-MIT-lightgrey)](https://github.com/usama7365/toolpair/blob/main/LICENSE)
 
 **One interrupted tool call, and every later request fails:**
 
@@ -47,7 +47,7 @@ uvx --from git+https://github.com/usama7365/toolpair toolpair
 It needs Python 3.9 or newer and has no dependencies.
 
 To use it as a library, `pip install git+https://github.com/usama7365/toolpair`, or copy
-[`src/toolpair.py`](src/toolpair.py) into your project.
+[`src/toolpair.py`](https://github.com/usama7365/toolpair/blob/main/src/toolpair.py) into your project.
 
 ## Library
 
@@ -119,4 +119,4 @@ Bug reports with a small reproducing file are very welcome.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/usama7365/toolpair/blob/main/LICENSE)
