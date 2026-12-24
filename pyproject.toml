@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toolpair"
+description = "Fix broken tool_use / tool_result and tool_calls pairing in LLM message histories, and trim history without cutting a tool exchange in half."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Usama Aamir" }]
+keywords = ["llm", "ai-agents", "anthropic", "openai", "claude", "tool-calling", "function-calling", "agents", "python", "context-window"]
+dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://github.com/usama7365/toolpair"
+Issues = "https://github.com/usama7365/toolpair/issues"
+
+[project.scripts]
+toolpair = "toolpair:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["toolpair"]
+
+[tool.setuptools.dynamic]
+version = { attr = "toolpair.__version__" }
