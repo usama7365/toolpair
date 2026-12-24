@@ -35,18 +35,18 @@ are cut to save tokens. The bad history is then saved, so retrying never helps.
 ## Install
 
 ```sh
-pipx install git+https://github.com/usama7365/toolpair
+pipx install toolpair
 ```
 
 or run it once without installing:
 
 ```sh
-uvx --from git+https://github.com/usama7365/toolpair toolpair
+uvx toolpair
 ```
 
 It needs Python 3.9 or newer and has no dependencies.
 
-To use it as a library, `pip install git+https://github.com/usama7365/toolpair`, or copy
+To use it as a library, `pip install toolpair`, or copy
 [`src/toolpair.py`](https://github.com/usama7365/toolpair/blob/main/src/toolpair.py) into your project.
 
 ## Library
